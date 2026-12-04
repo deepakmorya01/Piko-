@@ -27,6 +27,7 @@
     <!-- Ghost Section -->
     <string name="piko_category_ghost">Modo Fantasma</string>
     <string name="piko_view_stories_anonymously">Ver historias de forma anónima</string>
+    <string name="piko_pause_reels_watch_history">Pausar el historial de Reels vistos</string>
     <string name="piko_view_live_anonymously">Ver directos de forma anónima</string>
     <string name="piko_disable_typing_status">Desactivar el estado de escribiendo</string>
     <string name="piko_disable_screenshot_detection">Desactivar la detección de capturas de pantalla</string>
@@ -124,6 +125,8 @@
     <string name="piko_follow_list_non_follower_badge_desc">Agrega una insignia a las filas de tu propia lista de seguimiento para las cuentas que no te siguen</string>
     <string name="piko_resume_reels_after_scrolling">Recordar la posición de reproducción en los Reels</string>
     <string name="piko_resume_reels_after_scrolling_desc">Recuerda tu posición de reproducción cuando te desplazas a otro Reel</string>
+    <string name="piko_hide_reels_comment_bar">Ocultar barra de comentarios de Reels</string>
+    <string name="piko_hide_reels_comment_bar_desc">Oculta la barra de comentarios en la parte inferior de Reels</string>
     <string name="piko_improve_image_viewing">Mejorar calidad de imágenes</string>
     <string name="piko_improve_image_viewing_desc">Obtiene imágenes con la resolución máxima del servidor. Puede reducir el rendimiento, aumentar el tamaño de los datos de la aplicación o hacer que la aplicación cambie a un diseño más antiguo</string>
     <string name="piko_copy_comment">Copiar comentario</string>
@@ -153,12 +156,10 @@
     <string name="piko_hidden_chats_desc">Añade una opción para ocultar al menú de pulsación larga de los chats, que mueve el chat a una bandeja privada, independiente para cada cuenta.</string>
     <string name="piko_hidden_chats_hidden">Chat oculto</string>
     <string name="piko_hidden_chats_unhidden">Chat desoculto</string>
-    <string name="piko_hidden_chats_opened">Chats ocultos</string>
-    <string name="piko_hidden_chats_closed">Vuelve a tu bandeja de entrada</string>
+    <string name="piko_hidden_chats_unavailable">No se pudieron abrir chats ocultos</string>
+    <string name="piko_view_hidden_chats">Ver chats ocultos</string>
     <string name="piko_hidden_chats_mute">Silenciar chats ocultos</string>
     <string name="piko_hidden_chats_mute_desc">No mostrar notificaciones de mensajes de chats que has ocultado</string>
-    <string name="piko_hidden_chats_taps">Toca para abrir chats ocultos</string>
-    <string name="piko_hidden_chats_taps_desc">Pulsa el botón de mensajes muchas veces seguidas para cambiar entre tu bandeja de entrada y tus chats ocultos</string>
     <!-- DM Section -->
     <string name="piko_category_dm">Mensaje Directo</string>
     <string name="piko_disable_disappearing_messages_gesture">Desactivar deslizar para mensajes temporales</string>
@@ -191,6 +192,7 @@
     <string name="piko_customise_story_ring_size_desc">Cambiar el tamaño del anillo de la historia en un porcentaje</string>
     <string name="piko_disable_story_flipping">Desactiva saltar a la siguiente historia automáticamente</string>
     <string name="piko_disable_story_flipping_desc">Desactiva saltar a la siguiente historia automáticamente</string>
+    <string name="piko_disable_story_swipe_up_reply">Desactivar las reacciones rápidas deslizando hacia arriba</string>
     <string name="piko_loop_story">Historia en bucle</string>
     <string name="piko_loop_story_desc">Repite la historia actual cuando termine</string>
     <string name="piko_hide_story_follow_button">Ocultar el botón de seguir en las historias</string>
@@ -235,10 +237,15 @@
     <string name="piko_download_file_name_token_username">Nombre de usuario</string>
     <string name="piko_download_file_name_token_media_id">Identificación de medios</string>
     <string name="piko_download_file_name_token_shortcode">Código corto</string>
-    <string name="piko_download_file_name_token_upload_date">Fecha</string>
-    <string name="piko_download_file_name_token_upload_time">Tiempo</string>
-    <string name="piko_download_file_name_token_upload_timestamp">Marca de tiempo</string>
-    <string name="piko_download_file_name_token_type">Tipo</string>
+    <string name="piko_download_file_name_token_upload_date">Fecha de la publicación</string>
+    <string name="piko_download_file_name_token_upload_time">Hora de la publicación</string>
+    <string name="piko_download_file_name_token_upload_timestamp">Marca de tiempo de la publicación</string>
+    <string name="piko_download_file_name_token_download_date">Fecha de descarga</string>
+    <string name="piko_download_file_name_token_download_time">Hora de descarga</string>
+    <string name="piko_download_file_name_token_download_timestamp">Marca de tiempo de descarga</string>
+    <string name="piko_download_file_name_token_type">Tipo de contenido</string>
+    <string name="piko_download_file_name_token_post_type">Tipo de publicación</string>
+    <string name="piko_download_file_name_token_caption">Descripción</string>
     <string name="piko_download_file_name_token_carousel_index">Carrusel</string>
     <string name="piko_download_file_name_token_variant_suffix">Variante</string>
     <string name="piko_download_current_media">Descargar este medio</string>
@@ -353,9 +360,6 @@
     <string name="piko_action_bar_button_settings_icon">Icono de configuración</string>
     <string name="piko_action_bar_button_ghost_mode_icon">Icono de modo fantasma</string>
     <string name="piko_action_bar_button_jump_oldest_icon">Ir al icono de mensaje más antiguo</string>
-    <string name="piko_jump_oldest_started">Saltando al mensaje más antiguo, pulsa de nuevo para cancelar</string>
-    <string name="piko_jump_oldest_cancelled">Cancelado</string>
-    <string name="piko_jump_oldest_stopped">Se ha detenido la espera de mensajes antiguos. Toque de nuevo para reintentar.</string>
     <string name="piko_action_bar_button_profile_info_icon">Icono de información de perfil</string>
     <string name="piko_action_bar_button_create_icon">Crear icono</string>
     <string name="piko_action_bar_button_notifications_icon">Icono de notificaciones</string>
@@ -509,6 +513,7 @@
     <string name="piko_rec_flag_85030_name" formatted="false">"Nuevas fuentes y animaciones para Historias"</string>
     <string name="piko_rec_flag_125004_name" formatted="false">"Nuevas fuentes de Instagram Plus para Historias"</string>
     <string name="piko_rec_flag_125004_desc" formatted="false">"Asegúrate de activar la opción para acceder a las funciones de Instagram Plus."</string>
+    <string name="piko_rec_flag_117613_0_name" formatted="false">"Usar un icono lineal para el menú de opciones"</string>
     <string name="piko_rec_flag_group_98ff88f597bb114beb0a03ab4b62049d_name" formatted="false">"Mostrar ventas adicionales de Instagram Plus"</string>
     <string name="piko_rec_flag_group_98ff88f597bb114beb0a03ab4b62049d_desc" formatted="false">"Desactiva para ocultar las indicaciones de actualización de Instagram Plus y consejos introductorios"</string>
     <string name="piko_rec_flag_group_65cac12ba706136a11ae80962a10fc13_name" formatted="false">"Características seleccionadas de Instagram Plus y puntos de entrada"</string>
@@ -530,6 +535,8 @@
     <string name="piko_rec_flag_82799_16_desc" formatted="false">"Desactiva la opción y configura «Duración mínima del Reel para la barra de búsqueda» en 1 para que aparezca la barra de búsqueda en todos los Reels"</string>
     <string name="piko_rec_flag_82799_41_name" formatted="false">"Duración mínima del Reel para la barra de búsqueda "</string>
     <string name="piko_rec_flag_82799_41_desc" formatted="false">"Establece el valor en 1 y desactiva la opción «Ocultar la barra de desplazamiento en los Reels cortos» para que aparezca la barra de desplazamiento en todos los Reels"</string>
+    <string name="piko_rec_flag_102504_0_name" formatted="false">"Ocultar la barra de emojis en los comentarios de Reels"</string>
+    <string name="piko_rec_flag_102504_0_desc" formatted="false">"Se aplica cuando el Reel permanece visible por encima de los comentarios"</string>
     <string name="piko_rec_flag_98405_name" formatted="false">"Mostrar un spoiler de la foto/vídeo temporal en directo"</string>
     <string name="piko_rec_flag_46551_name" formatted="false">"Permitir la ampliación de fotos de perfil"</string>
     <string name="piko_rec_flag_46551_desc" formatted="false">"Muestra un nuevo botón en la sección de configuración de 'Privacidad de la cuenta' que permita a los usuarios activar o desactivar el zoom en su foto de perfil."</string>
@@ -540,6 +547,8 @@
     <string name="piko_rec_flag_77064_desc" formatted="false">"para notificaciones y en directo"</string>
     <string name="piko_rec_flag_91066_name" formatted="false">"Rediseño para la configuración de notificaciones"</string>
     <string name="piko_rec_flag_127260_name" formatted="false">"Envía reacciones rápidas con emojis manteniendo pulsado el botón Me gusta de la historia"</string>
+    <string name="piko_rec_flag_107892_3_name" formatted="false">"Mostrar la tarjeta de audio en el menú de la historia"</string>
+    <string name="piko_rec_flag_107892_3_desc" formatted="false">"Desactiva para ocultar el título de la canción, el artista y la ilustración en el menú historia"</string>
     <string name="piko_rec_flag_group_aa5ee1635c3d9669b9fc4b82e2cf511b_name" formatted="false">"Mostrar puntos de entrada y prompts de Meta AI"</string>
     <string name="piko_rec_flag_group_aa5ee1635c3d9669b9fc4b82e2cf511b_desc" formatted="false">"Desactivar para ocultar puntos de entrada y avisos de Meta AI"</string>
     <string name="piko_rec_flag_group_07c8e3234c2abbfa9b05d389252b1e48_name" formatted="false">"Ocultar indicaciones y puntos de entrada adicionales de Meta AI"</string>
@@ -548,14 +557,15 @@
     <string name="piko_rec_flag_136724_7_desc" formatted="false">"No oculta el acceso directo cuando se instala una versión compatible de la aplicación Muse "</string>
     <string name="piko_rec_flag_66222_6_name" formatted="false">"Ocultar los botones de «Me interesa» debajo de los Reels"</string>
     <string name="piko_rec_flag_66222_6_desc" formatted="false">"Se aplica a los botones «Me interesa» y «No me interesa» que aparecen debajo de los Reels que no son anuncios, sin afectar el menú desplegable"</string>
+    <string name="piko_rec_flag_101583_3_name" formatted="false">"Mostrar sugerencias de búsqueda de productos por encima del nombre de usuario en Reels"</string>
+    <string name="piko_rec_flag_101583_6_name" formatted="false">"Mostrar sugerencias de búsqueda de productos en la parte superior de los comentarios"</string>
     <string name="piko_rec_flag_55922_2_name" formatted="false">"Opción de interés en el menú de Reels"</string>
     <string name="piko_rec_flag_55922_2_desc" formatted="false">"Desactiva la opción de interés de Reels y configura su diseño en 1 para ocultar tanto «Me interesa» como «No me interesa» en el menú de opciones rediseñado."</string>
     <string name="piko_rec_flag_84236_0_name" formatted="false">"Diseño de la opción de interés de Reels"</string>
     <string name="piko_rec_flag_84236_0_desc" formatted="false">"Establece el valor en 1 y desactiva la opción «Interesado» en el menú de Reels para ocultar ambas opciones de retroalimentación en el menú de desbordamiento rediseñado"</string>
     <string name="piko_rec_flag_45023_0_name" formatted="false">"Compartir códigos QR"</string>
     <string name="piko_rec_flag_45023_0_desc" formatted="false">"También controla la opción de código QR en el menú de publicaciones"</string>
-    <string name="piko_rec_flag_97046_1_name" formatted="false">"Ocultar la opción Ver todos los remixes"</string>
-    <string name="piko_rec_flag_97046_1_desc" formatted="false">"También puede ocultar opciones de remix agrupadas en publicaciones originales elegibles"</string>
+    <string name="piko_rec_flag_97046_0_name" formatted="false">"Ocultar Remix y Secuencia en el menú de bobinas"</string>
     <string name="piko_rec_flag_31983_10_name" formatted="false">"Ocultar la opción de dejar de seguir en el menú de publicación"</string>
     <string name="piko_rec_flag_40597_31_name" formatted="false">"Opción de favoritos en el menú de publicación"</string>
     <string name="piko_rec_flag_72006_9_name" formatted="false">"Opción de pantalla completa en el menú de bobinas rediseñadas"</string>
@@ -563,12 +573,10 @@
     <string name="piko_rec_flag_83371_0_desc" formatted="false">"Al desactivarla, también se oculta la opción del menú, a menos que la variable clips_tab en ig_android_long_press esté configurada en auto_scroll"</string>
     <string name="piko_rec_flag_94528_0_name" formatted="false">"Navegación simplificada por la bandeja de entrada de mensajes directos"</string>
     <string name="piko_rec_flag_94528_0_desc" formatted="false">"Reemplaza la barra de búsqueda por un ícono de búsqueda en el encabezado"</string>
-    <string name="piko_rec_flag_75196_8_name" formatted="false">"Sugerencias para la bandeja de entrada de mensajes directos"</string>
-    <string name="piko_rec_flag_75196_8_desc" formatted="false">"Establece el valor en 9000000000 para ocultar las sugerencias en la bandeja de entrada de mensajes directos"</string>
+    <string name="piko_rec_flag_79665_16_name" formatted="false">"Diseño de pestañas deslizables"</string>
+    <string name="piko_rec_flag_79665_16_desc" formatted="false">"Selecciona Activar para deslizar a la izquierda o a la derecha entre las pestañas principales. Selecciona Desactivar para usar el diseño clásico con el botón de mensajes en la parte superior derecha del feed de inicio"</string>
     <string name="piko_rec_flag_126024_12_name" formatted="false">"Barra de pestañas flotante"</string>
-    <string name="piko_rec_flag_126024_12_desc" formatted="false">"No disponible con el diseño de navegación «Homecoming»"</string>
     <string name="piko_rec_flag_126411_0_name" formatted="false">"Fondo de la pastilla para la pestaña seleccionada"</string>
-    <string name="piko_rec_flag_33903_2_name" formatted="false">"Cuentas sugeridas en tu perfil"</string>
     <string name="piko_rec_flag_78393_3_name" formatted="false">"Ocultar la flecha de ordenación en los Reels del perfil"</string>
     <string name="piko_rec_flag_group_3ea1d8e866d3fdcf760c8dcb56c0876b_name" formatted="false">"Diseño de borde a borde"</string>
     <string name="piko_rec_flag_group_3ea1d8e866d3fdcf760c8dcb56c0876b_desc" formatted="false">"Amplía la pantalla principal hacia las áreas de la barra de estado y la barra de navegación del sistema en Android 15 o versiones posteriores"</string>
@@ -582,8 +590,6 @@
     <string name="piko_rec_flag_111509_21_desc" formatted="false">"Desactiva esta opción para que las búsquedas recientes se muestren en una lista vertical."</string>
     <string name="piko_rec_flag_111509_25_name" formatted="false">"Carrusel de sugerencias de la barra de búsqueda"</string>
     <string name="piko_rec_flag_111509_26_name" formatted="false">"Carrusel de pistas en la barra de búsqueda (dinámico)"</string>
-    <string name="piko_rec_flag_group_cb40d6eb2313fdb53365bfcf626bd4ab_name" formatted="false">"Usuarios sugeridos en estado nulo de búsqueda"</string>
-    <string name="piko_rec_flag_group_cb40d6eb2313fdb53365bfcf626bd4ab_desc" formatted="false">"Desactiva para ocultar cuentas sugeridas desde la pantalla de búsqueda."</string>
     <string name="piko_rec_flag_111509_17_name" formatted="false">"Búsquedas recientes máximas mostradas (Android)"</string>
     <string name="piko_rec_flag_111509_17_desc" formatted="false">"Número de perfiles recientes guardados en el historial de búsqueda. El valor clásico era 25."</string>
     <string name="piko_rec_flag_111509_1_name" formatted="false">"Búsquedas recientes máximas mostradas"</string>
@@ -599,17 +605,12 @@
     <string name="piko_rec_flag_121655_0_name" formatted="false">"Notas de la encuesta"</string>
     <string name="piko_rec_flag_121655_0_desc" formatted="false">"Habilitar para que la función de encuesta de notas (No está garantizada que funcione)."</string>
     <string name="piko_rec_flag_76757_0_name" formatted="false">"Mezclas"</string>
-    <string name="piko_rec_flag_76757_0_desc" formatted="false">"Desactiva esta opción para ocultar el botón «Blends» en el encabezado de los chats que cumplan con los requisitos."</string>
-    <string name="piko_rec_flag_140592_0_name" formatted="false">"Botón de perfil de Muse"</string>
-    <string name="piko_rec_flag_140592_0_desc" formatted="false">"Desactiva esta opción para ocultar el botón «Muse» en la barra de navegación de tu perfil"</string>
-    <string name="piko_rec_flag_58467_20_name" formatted="false">"Botón de perfil de Threads"</string>
-    <string name="piko_rec_flag_58467_20_desc" formatted="false">"Desactivar el botón para eliminar los threads en los perfiles."</string>
+    <string name="piko_rec_flag_140592_0_name" formatted="false">"Botón de Muse"</string>
+    <string name="piko_rec_flag_58467_20_name" formatted="false">"Botón de Threads"</string>
     <string name="piko_rec_flag_83371_10_name" formatted="false">"Desplazamiento automático por sesión"</string>
     <string name="piko_rec_flag_83371_10_desc" formatted="false">"Desactiva esta opción para que el desplazamiento automático se mantenga tal como lo dejaste, en lugar de desactivarse cada vez que cierres Instagram."</string>
     <string name="piko_rec_flag_group_fc4d723f6d7a1bf010a75375b61a3934_name" formatted="false">"Subidas de alta calidad"</string>
     <string name="piko_rec_flag_group_fc4d723f6d7a1bf010a75375b61a3934_desc" formatted="false">"Habilitar para mejorar la calidad de las subidas."</string>
-    <string name="piko_rec_flag_group_d635982bb65ea560b908003df98afb8c_name" formatted="false">"Subidas de videos con superresolución (aprendizaje automático)"</string>
-    <string name="piko_rec_flag_group_d635982bb65ea560b908003df98afb8c_desc" formatted="false">"Permite aumentar la resolución de todos los videos a 1080p (si la resolución es inferior a 1080p) mediante el aprendizaje automático integrado en el dispositivo."</string>
     <string name="piko_rec_flag_80122_1_name" formatted="false">"Compresión de galerías WebP"</string>
     <string name="piko_rec_flag_80122_1_desc" formatted="false">"Establece este valor en 100 para obtener la máxima calidad WebP cuando Instagram cree una copia temporal de una foto de la galería para un mensaje directo. Esta configuración solo se aplica cuando igd_webp_device_gallery está habilitado."</string>
     <string name="piko_rec_flag_55416_1_name" formatted="false">"Compresión de archivos subidos a Heic"</string>
